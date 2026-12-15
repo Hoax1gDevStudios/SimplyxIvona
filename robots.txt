@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://simplyxivona.vercel.app/sitemap.xml
